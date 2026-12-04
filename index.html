@@ -1,624 +1,529 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Enalytix | AI-Powered Video Analytics — Company Profile</title>
-  <meta name="description"
-    content="Download the Enalytix company profile: AI-powered video analytics that converts CCTV footage into real-time business KPIs.">
-  <style>
-    :root {
-      --ink: #0b1b2b;
-      --ink-soft: #44556a;
-      --paper: #f6f8fb;
-      --card: #ffffff;
-      --brand: #0d6e6e;
-      --brand-dark: #084f4f;
-      --brand-light: #12a3a3;
-      --accent: #ffb020;
-      --line: #e4e9ef;
-      --shadow: 0 20px 50px -20px rgba(11, 27, 43, 0.25);
-    }
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Enalytix | AI-Powered Video Analytics — Company Profile</title>
+<meta name="description" content="Download the Enalytix company profile: AI-powered video analytics that converts CCTV footage into real-time business KPIs.">
+<style>
+  :root{
+    --ink:#0b1b2b;
+    --ink-soft:#44556a;
+    --paper:#f6f8fb;
+    --card:#ffffff;
+    --brand:#7252cd;
+    --brand-dark:#4e36a0;
+    --brand-light:#9476e0;
+    --accent:#ffb020;
+    --line:#e4e9ef;
+    --shadow: 0 20px 50px -20px rgba(11,27,43,0.25);
+  }
+  *{box-sizing:border-box;}
+  html,body{margin:0;padding:0;}
+  body{
+    font-family:'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;
+    background:
+      radial-gradient(1100px 500px at 85% -10%, rgba(148,118,224,0.12), transparent 60%),
+      radial-gradient(900px 500px at -10% 0%, rgba(78,54,160,0.10), transparent 55%),
+      var(--paper);
+    color:var(--ink);
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+  }
+  a{color:inherit;}
 
-    * {
-      box-sizing: border-box;
-    }
+  header.site{
+    padding:28px 6vw 0;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+  }
+  .brand{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    font-weight:800;
+    font-size:1.35rem;
+    letter-spacing:0.5px;
+  }
+  .brand .mark{
+    width:34px;height:34px;border-radius:9px;
+    background:linear-gradient(135deg,var(--brand-light),var(--brand-dark));
+    display:flex;align-items:center;justify-content:center;
+    color:white;font-size:1rem;font-weight:900;
+    box-shadow:0 6px 16px -4px rgba(78,54,160,0.5);
+  }
+  .brand small{
+    display:block;font-weight:500;font-size:0.62rem;color:var(--ink-soft);
+    letter-spacing:1.5px;text-transform:uppercase;margin-top:1px;
+  }
+  header.site nav a{
+    font-size:0.85rem;color:var(--ink-soft);text-decoration:none;margin-left:28px;
+  }
 
-    html,
-    body {
-      margin: 0;
-      padding: 0;
-    }
+  main{
+    flex:1;
+    display:grid;
+    grid-template-columns: 1.15fr 0.85fr;
+    gap:48px;
+    align-items:center;
+    max-width:1180px;
+    margin:0 auto;
+    padding:56px 6vw 64px;
+    width:100%;
+  }
 
-    body {
-      font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;
-      background:
-        radial-gradient(1100px 500px at 85% -10%, rgba(18, 163, 163, 0.12), transparent 60%),
-        radial-gradient(900px 500px at -10% 0%, rgba(8, 79, 79, 0.10), transparent 55%),
-        var(--paper);
-      color: var(--ink);
-      min-height: 100vh;
-      display: flex;
-      flex-direction: column;
-    }
+  .copy .eyebrow{
+    display:inline-flex;align-items:center;gap:8px;
+    background:rgba(114,82,205,0.08);
+    color:var(--brand-dark);
+    font-size:0.75rem;font-weight:700;letter-spacing:0.6px;text-transform:uppercase;
+    padding:7px 14px;border-radius:999px;margin-bottom:22px;
+  }
+  .copy .eyebrow::before{content:"●";color:var(--accent);font-size:0.6rem;}
 
-    a {
-      color: inherit;
-    }
+  .copy h1{
+    font-size:clamp(2.1rem, 3.6vw, 3rem);
+    line-height:1.12;
+    margin:0 0 18px;
+    font-weight:800;
+    letter-spacing:-0.5px;
+  }
+  .copy h1 span{color:var(--brand);}
 
-    header.site {
-      padding: 28px 6vw 0;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-    }
+  .copy p.lead{
+    font-size:1.08rem;
+    color:var(--ink-soft);
+    max-width:46ch;
+    margin:0 0 30px;
+    line-height:1.6;
+  }
 
-    .brand {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      font-weight: 800;
-      font-size: 1.35rem;
-      letter-spacing: 0.5px;
-    }
+  .stats{
+    display:flex;
+    gap:28px;
+    margin-bottom:34px;
+    flex-wrap:wrap;
+  }
+  .stats div{min-width:92px;}
+  .stats strong{
+    display:block;font-size:1.6rem;font-weight:800;color:var(--brand-dark);
+  }
+  .stats span{font-size:0.78rem;color:var(--ink-soft);}
 
-    .brand .mark {
-      width: 34px;
-      height: 34px;
-      border-radius: 9px;
-      background: linear-gradient(135deg, var(--brand-light), var(--brand-dark));
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      color: white;
-      font-size: 1rem;
-      font-weight: 900;
-      box-shadow: 0 6px 16px -4px rgba(8, 79, 79, 0.5);
-    }
+  .pillars{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:12px;
+    max-width:460px;
+  }
+  .pillars div{
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:12px;
+    padding:14px 16px;
+    font-size:0.85rem;
+    font-weight:600;
+    color:var(--ink);
+    display:flex;align-items:center;gap:10px;
+  }
+  .pillars div::before{
+    content:"";
+    width:8px;height:8px;border-radius:50%;
+    background:var(--brand-light);
+    flex-shrink:0;
+  }
 
-    .brand small {
-      display: block;
-      font-weight: 500;
-      font-size: 0.62rem;
-      color: var(--ink-soft);
-      letter-spacing: 1.5px;
-      text-transform: uppercase;
-      margin-top: 1px;
-    }
+  /* Form card */
+  .card{
+    background:var(--card);
+    border-radius:20px;
+    box-shadow:var(--shadow);
+    border:1px solid var(--line);
+    padding:38px 34px 32px;
+    position:relative;
+    overflow:hidden;
+  }
+  .card::before{
+    content:"";
+    position:absolute;top:0;left:0;right:0;height:5px;
+    background:linear-gradient(90deg,var(--brand-light),var(--brand-dark));
+  }
+  .card .doc-chip{
+    display:flex;align-items:center;gap:12px;
+    background:var(--paper);
+    border:1px solid var(--line);
+    border-radius:12px;
+    padding:12px 14px;
+    margin-bottom:22px;
+  }
+  .card .doc-chip .ico{
+    width:38px;height:38px;border-radius:9px;
+    background:#fdeccb;color:#a9650a;
+    display:flex;align-items:center;justify-content:center;
+    font-weight:800;font-size:0.72rem;
+    flex-shrink:0;
+  }
+  .card .doc-chip .meta p{margin:0;font-size:0.85rem;font-weight:700;}
+  .card .doc-chip .meta span{font-size:0.72rem;color:var(--ink-soft);}
 
-    header.site nav a {
-      font-size: 0.85rem;
-      color: var(--ink-soft);
-      text-decoration: none;
-      margin-left: 28px;
-    }
+  .card h2{
+    margin:0 0 6px;
+    font-size:1.3rem;
+    font-weight:800;
+  }
+  .card p.sub{
+    margin:0 0 24px;
+    font-size:0.88rem;
+    color:var(--ink-soft);
+    line-height:1.5;
+  }
 
-    main {
-      flex: 1;
-      display: grid;
-      grid-template-columns: 1.15fr 0.85fr;
-      gap: 48px;
-      align-items: center;
-      max-width: 1180px;
-      margin: 0 auto;
-      padding: 56px 6vw 64px;
-      width: 100%;
-    }
+  .field{margin-bottom:16px;}
+  .field label{
+    display:block;
+    font-size:0.78rem;
+    font-weight:700;
+    color:var(--ink);
+    margin-bottom:6px;
+  }
+  .field input{
+    width:100%;
+    padding:12px 14px;
+    border-radius:10px;
+    border:1.5px solid var(--line);
+    font-size:0.95rem;
+    font-family:inherit;
+    color:var(--ink);
+    background:#fcfdfe;
+    transition:border-color .15s, box-shadow .15s;
+  }
+  .field input:focus{
+    outline:none;
+    border-color:var(--brand-light);
+    box-shadow:0 0 0 3px rgba(148,118,224,0.15);
+  }
+  .field .err{
+    display:none;
+    color:#c0392b;
+    font-size:0.74rem;
+    margin-top:5px;
+    font-weight:600;
+  }
+  .field.invalid input{border-color:#c0392b;}
+  .field.invalid .err{display:block;}
 
-    .copy .eyebrow {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      background: rgba(13, 110, 110, 0.08);
-      color: var(--brand-dark);
-      font-size: 0.75rem;
-      font-weight: 700;
-      letter-spacing: 0.6px;
-      text-transform: uppercase;
-      padding: 7px 14px;
-      border-radius: 999px;
-      margin-bottom: 22px;
-    }
+  .phone-wrap{
+    display:flex;
+    align-items:stretch;
+    border-radius:10px;
+    border:1.5px solid var(--line);
+    background:#fcfdfe;
+    overflow:hidden;
+    transition:border-color .15s, box-shadow .15s;
+  }
+  .phone-wrap:focus-within{
+    border-color:var(--brand-light);
+    box-shadow:0 0 0 3px rgba(148,118,224,0.15);
+  }
+  .phone-wrap .cc{
+    display:flex;align-items:center;
+    gap:6px;
+    padding:0 12px;
+    font-size:0.95rem;
+    font-weight:700;
+    color:var(--ink-soft);
+    background:var(--paper);
+    border-right:1.5px solid var(--line);
+    flex-shrink:0;
+  }
+  .phone-wrap .cc .flag{font-size:1rem;}
+  .phone-wrap input{
+    flex:1;
+    min-width:0;
+    border:none;
+    background:transparent;
+    padding:12px 14px;
+    font-size:0.95rem;
+    font-family:inherit;
+    color:var(--ink);
+  }
+  .phone-wrap input:focus{outline:none;}
+  .field.invalid .phone-wrap{border-color:#c0392b;}
 
-    .copy .eyebrow::before {
-      content: "●";
-      color: var(--accent);
-      font-size: 0.6rem;
-    }
+  button.submit{
+    width:100%;
+    border:none;
+    cursor:pointer;
+    padding:14px 18px;
+    border-radius:12px;
+    background:linear-gradient(135deg,var(--brand-light),var(--brand-dark));
+    color:#fff;
+    font-size:0.98rem;
+    font-weight:800;
+    letter-spacing:0.2px;
+    margin-top:6px;
+    box-shadow:0 10px 24px -8px rgba(78,54,160,0.55);
+    transition:transform .12s ease, box-shadow .12s ease;
+    display:flex;align-items:center;justify-content:center;gap:8px;
+  }
+  button.submit:hover{transform:translateY(-1px);}
+  button.submit:active{transform:translateY(0);}
+  button.submit svg{width:17px;height:17px;}
 
-    .copy h1 {
-      font-size: clamp(2.1rem, 3.6vw, 3rem);
-      line-height: 1.12;
-      margin: 0 0 18px;
-      font-weight: 800;
-      letter-spacing: -0.5px;
-    }
+  .privacy{
+    margin-top:14px;
+    font-size:0.72rem;
+    color:#8a97a8;
+    text-align:center;
+    line-height:1.5;
+  }
 
-    .copy h1 span {
-      color: var(--brand);
-    }
+  .success{
+    display:none;
+    text-align:center;
+    padding:8px 0 2px;
+  }
+  .success.show{display:block;}
+  .success .tick{
+    width:54px;height:54px;border-radius:50%;
+    background:rgba(148,118,224,0.12);
+    color:var(--brand-dark);
+    display:flex;align-items:center;justify-content:center;
+    margin:0 auto 16px;
+    font-size:1.6rem;
+  }
+  .success h3{margin:0 0 8px;font-size:1.15rem;font-weight:800;}
+  .success p{margin:0 0 20px;font-size:0.88rem;color:var(--ink-soft);}
+  .success a.again{
+    font-size:0.82rem;font-weight:700;color:var(--brand-dark);text-decoration:none;
+    border-bottom:1.5px solid var(--brand-light);
+    padding-bottom:1px;
+  }
+  .card .form-wrap.hide{display:none;}
 
-    .copy p.lead {
-      font-size: 1.08rem;
-      color: var(--ink-soft);
-      max-width: 46ch;
-      margin: 0 0 30px;
-      line-height: 1.6;
-    }
+  footer.site{
+    text-align:center;
+    padding:22px 6vw 30px;
+    font-size:0.78rem;
+    color:#9aa6b3;
+  }
 
-    .stats {
-      display: flex;
-      gap: 28px;
-      margin-bottom: 34px;
-      flex-wrap: wrap;
-    }
-
-    .stats div {
-      min-width: 92px;
-    }
-
-    .stats strong {
-      display: block;
-      font-size: 1.6rem;
-      font-weight: 800;
-      color: var(--brand-dark);
-    }
-
-    .stats span {
-      font-size: 0.78rem;
-      color: var(--ink-soft);
-    }
-
-    .pillars {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 12px;
-      max-width: 460px;
-    }
-
-    .pillars div {
-      background: var(--card);
-      border: 1px solid var(--line);
-      border-radius: 12px;
-      padding: 14px 16px;
-      font-size: 0.85rem;
-      font-weight: 600;
-      color: var(--ink);
-      display: flex;
-      align-items: center;
-      gap: 10px;
-    }
-
-    .pillars div::before {
-      content: "";
-      width: 8px;
-      height: 8px;
-      border-radius: 50%;
-      background: var(--brand-light);
-      flex-shrink: 0;
-    }
-
-    /* Form card */
-    .card {
-      background: var(--card);
-      border-radius: 20px;
-      box-shadow: var(--shadow);
-      border: 1px solid var(--line);
-      padding: 38px 34px 32px;
-      position: relative;
-      overflow: hidden;
-    }
-
-    .card::before {
-      content: "";
-      position: absolute;
-      top: 0;
-      left: 0;
-      right: 0;
-      height: 5px;
-      background: linear-gradient(90deg, var(--brand-light), var(--brand-dark));
-    }
-
-    .card .doc-chip {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-      background: var(--paper);
-      border: 1px solid var(--line);
-      border-radius: 12px;
-      padding: 12px 14px;
-      margin-bottom: 22px;
-    }
-
-    .card .doc-chip .ico {
-      width: 38px;
-      height: 38px;
-      border-radius: 9px;
-      background: #fdeccb;
-      color: #a9650a;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-weight: 800;
-      font-size: 0.72rem;
-      flex-shrink: 0;
-    }
-
-    .card .doc-chip .meta p {
-      margin: 0;
-      font-size: 0.85rem;
-      font-weight: 700;
-    }
-
-    .card .doc-chip .meta span {
-      font-size: 0.72rem;
-      color: var(--ink-soft);
-    }
-
-    .card h2 {
-      margin: 0 0 6px;
-      font-size: 1.3rem;
-      font-weight: 800;
-    }
-
-    .card p.sub {
-      margin: 0 0 24px;
-      font-size: 0.88rem;
-      color: var(--ink-soft);
-      line-height: 1.5;
-    }
-
-    .field {
-      margin-bottom: 16px;
-    }
-
-    .field label {
-      display: block;
-      font-size: 0.78rem;
-      font-weight: 700;
-      color: var(--ink);
-      margin-bottom: 6px;
-    }
-
-    .field input {
-      width: 100%;
-      padding: 12px 14px;
-      border-radius: 10px;
-      border: 1.5px solid var(--line);
-      font-size: 0.95rem;
-      font-family: inherit;
-      color: var(--ink);
-      background: #fcfdfe;
-      transition: border-color .15s, box-shadow .15s;
-    }
-
-    .field input:focus {
-      outline: none;
-      border-color: var(--brand-light);
-      box-shadow: 0 0 0 3px rgba(18, 163, 163, 0.15);
-    }
-
-    .field .err {
-      display: none;
-      color: #c0392b;
-      font-size: 0.74rem;
-      margin-top: 5px;
-      font-weight: 600;
-    }
-
-    .field.invalid input {
-      border-color: #c0392b;
-    }
-
-    .field.invalid .err {
-      display: block;
-    }
-
-    button.submit {
-      width: 100%;
-      border: none;
-      cursor: pointer;
-      padding: 14px 18px;
-      border-radius: 12px;
-      background: linear-gradient(135deg, var(--brand-light), var(--brand-dark));
-      color: #fff;
-      font-size: 0.98rem;
-      font-weight: 800;
-      letter-spacing: 0.2px;
-      margin-top: 6px;
-      box-shadow: 0 10px 24px -8px rgba(8, 79, 79, 0.55);
-      transition: transform .12s ease, box-shadow .12s ease;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 8px;
-    }
-
-    button.submit:hover {
-      transform: translateY(-1px);
-    }
-
-    button.submit:active {
-      transform: translateY(0);
-    }
-
-    button.submit svg {
-      width: 17px;
-      height: 17px;
-    }
-
-    .privacy {
-      margin-top: 14px;
-      font-size: 0.72rem;
-      color: #8a97a8;
-      text-align: center;
-      line-height: 1.5;
-    }
-
-    .success {
-      display: none;
-      text-align: center;
-      padding: 8px 0 2px;
-    }
-
-    .success.show {
-      display: block;
-    }
-
-    .success .tick {
-      width: 54px;
-      height: 54px;
-      border-radius: 50%;
-      background: rgba(18, 163, 163, 0.12);
-      color: var(--brand-dark);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      margin: 0 auto 16px;
-      font-size: 1.6rem;
-    }
-
-    .success h3 {
-      margin: 0 0 8px;
-      font-size: 1.15rem;
-      font-weight: 800;
-    }
-
-    .success p {
-      margin: 0 0 20px;
-      font-size: 0.88rem;
-      color: var(--ink-soft);
-    }
-
-    .success a.again {
-      font-size: 0.82rem;
-      font-weight: 700;
-      color: var(--brand-dark);
-      text-decoration: none;
-      border-bottom: 1.5px solid var(--brand-light);
-      padding-bottom: 1px;
-    }
-
-    .card .form-wrap.hide {
-      display: none;
-    }
-
-    footer.site {
-      text-align: center;
-      padding: 22px 6vw 30px;
-      font-size: 0.78rem;
-      color: #9aa6b3;
-    }
-
-    @media (max-width: 860px) {
-      main {
-        grid-template-columns: 1fr;
-        padding-top: 36px;
-      }
-
-      .pillars {
-        max-width: none;
-      }
-
-      header.site {
-        padding: 22px 6vw 0;
-      }
-    }
-  </style>
+  @media (max-width: 860px){
+    main{grid-template-columns:1fr;padding-top:36px;}
+    .pillars{max-width:none;}
+    header.site{padding:22px 6vw 0;}
+  }
+</style>
 </head>
-
 <body>
 
-  <header class="site">
-    <div class="brand">
-      <div class="mark">EX</div>
-      <div>
-        Enalytix
-        <small>AI Video Analytics</small>
+<header class="site">
+  <div class="brand">
+    <div class="mark">EX</div>
+    <div>
+      Enalytix
+      <small>AI Video Analytics</small>
+    </div>
+  </div>
+  <nav>
+    <a href="https://www.enalytix.com" target="_blank" rel="noopener">enalytix.com</a>
+  </nav>
+</header>
+
+<main>
+  <section class="copy">
+    <span class="eyebrow">Company Profile · 2026</span>
+    <h1>Turn your CCTV footage into <span>real‑time business KPIs</span></h1>
+    <p class="lead">
+      Enalytix is an AI-powered video analytics platform that converts existing camera
+      infrastructure into a live source of footfall, conversion, safety and operational
+      insight — no manual monitoring required.
+    </p>
+
+    <div class="stats">
+      <div><strong>2020</strong><span>Operating since</span></div>
+      <div><strong>300+</strong><span>Cities</span></div>
+      <div><strong>7000+</strong><span>Live sites</span></div>
+      <div><strong>100+</strong><span>Specialists</span></div>
+    </div>
+
+    <div class="pillars">
+      <div>AI Retail Stores</div>
+      <div>AI Cafés (QSR)</div>
+      <div>Smart Field Force</div>
+      <div>Surveillance Alerts</div>
+      <div>Green / Sustainable Buildings</div>
+      <div>Automated Passenger Counting</div>
+    </div>
+  </section>
+
+  <section class="card">
+    <div class="doc-chip">
+      <div class="ico">PDF</div>
+      <div class="meta">
+        <p>Enalytix Company Profile</p>
+        <span>Jul 2026 · 15 pages</span>
       </div>
     </div>
-    <nav>
-      <a href="https://www.enalytix.com" target="_blank" rel="noopener">enalytix.com</a>
-    </nav>
-  </header>
 
-  <main>
-    <section class="copy">
-      <span class="eyebrow">Company Profile · 2026</span>
-      <h1>Turn your CCTV footage into <span>real‑time business KPIs</span></h1>
-      <p class="lead">
-        Enalytix is an AI-powered video analytics platform that converts existing camera
-        infrastructure into a live source of footfall, conversion, safety and operational
-        insight — no manual monitoring required.
-      </p>
+    <div class="form-wrap">
+      <h2>Get the full profile</h2>
+      <p class="sub">Share your details and we'll unlock the download instantly.</p>
 
-      <div class="stats">
-        <div><strong>2020</strong><span>Operating since</span></div>
-        <div><strong>300+</strong><span>Cities</span></div>
-        <div><strong>7000+</strong><span>Live sites</span></div>
-        <div><strong>100+</strong><span>Specialists</span></div>
-      </div>
-
-      <div class="pillars">
-        <div>AI Retail Stores</div>
-        <div>AI Cafés (QSR)</div>
-        <div>Smart Field Force</div>
-        <div>Surveillance Alerts</div>
-        <div>Green / Sustainable Buildings</div>
-        <div>Automated Passenger Counting</div>
-      </div>
-    </section>
-
-    <section class="card">
-      <div class="doc-chip">
-        <div class="ico">PDF</div>
-        <div class="meta">
-          <p>Enalytix Company Profile</p>
-          <span>Jul 2026 · 15 pages</span>
+      <form id="leadForm" novalidate>
+        <div class="field" id="nameField">
+          <label for="fullName">Full name</label>
+          <input type="text" id="fullName" name="fullName" placeholder="e.g. Priya Sharma" autocomplete="name">
+          <div class="err">Please enter your name.</div>
         </div>
-      </div>
 
-      <div class="form-wrap">
-        <h2>Get the full profile</h2>
-        <p class="sub">Share your details and we'll unlock the download instantly.</p>
-
-        <form id="leadForm" novalidate>
-          <div class="field" id="nameField">
-            <label for="fullName">Full name</label>
-            <input type="text" id="fullName" name="fullName" placeholder="e.g. Priya Sharma" autocomplete="name">
-            <div class="err">Please enter your name.</div>
+        <div class="field" id="phoneField">
+          <label for="phoneNumber">Phone number</label>
+          <div class="phone-wrap">
+            <span class="cc"><span class="flag">🇮🇳</span>+91</span>
+            <input type="tel" id="phoneNumber" name="phoneNumber" placeholder="98765 43210" autocomplete="tel" inputmode="numeric" maxlength="10">
           </div>
+          <div class="err">Enter a valid 10-digit Indian mobile number.</div>
+        </div>
 
-          <div class="field" id="phoneField">
-            <label for="phoneNumber">Phone number</label>
-            <input type="tel" id="phoneNumber" name="phoneNumber" placeholder="e.g. +91 98765 43210" autocomplete="tel">
-            <div class="err">Please enter a valid phone number.</div>
-          </div>
+        <button type="submit" class="submit">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="M7 10l5 5 5-5"/><path d="M5 21h14"/></svg>
+          Download company profile
+        </button>
 
-          <button type="submit" class="submit">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"
-              stroke-linejoin="round">
-              <path d="M12 3v12" />
-              <path d="M7 10l5 5 5-5" />
-              <path d="M5 21h14" />
-            </svg>
-            Download company profile
-          </button>
+        <p class="privacy">By downloading, you agree to be contacted by Enalytix about this profile. We don't share your details with third parties.</p>
+      </form>
+    </div>
 
-          <p class="privacy">By downloading, you agree to be contacted by Enalytix about this profile. We don't share
-            your details with third parties.</p>
-        </form>
-      </div>
+    <div class="success" id="successMsg">
+      <div class="tick">✓</div>
+      <h3>Thanks! Your download has started.</h3>
+      <p>If it didn't start automatically, use the button below.</p>
+      <a class="again" id="downloadAgain" href="#">Download again →</a>
+    </div>
+  </section>
+</main>
 
-      <div class="success" id="successMsg">
-        <div class="tick">✓</div>
-        <h3>Thanks! Your download has started.</h3>
-        <p>If it didn't start automatically, use the button below.</p>
-        <a class="again" id="downloadAgain" href="#">Download again →</a>
-      </div>
-    </section>
-  </main>
+<footer class="site">
+  © 2026 Enalytix · www.enalytix.com
+</footer>
 
-  <footer class="site">
-    © 2026 Enalytix · www.enalytix.com
-  </footer>
+<script>
+(function(){
+  const PDF_PATH = "pdf/Enalytix-Company-Profile.pdf";
+  const PDF_FILENAME = "Enalytix-Company-Profile-Jul-2026.pdf";
 
-  <script>
-    (function () {
-      const PDF_PATH = "pdf/Enalytix-Company-Profile.pdf";
-      const PDF_FILENAME = "Enalytix-Company-Profile-Jul-2026.pdf";
+  // Paste the Google Apps Script "Web app" URL here once deployed
+  // (see the deployment steps that came with this file). Leave it
+  // as-is and the form will still work — it'll just skip the sheet.
+  const SHEET_WEBAPP_URL = "PASTE_YOUR_APPS_SCRIPT_WEB_APP_URL_HERE";
 
-      // Paste the Google Apps Script "Web app" URL here once deployed
-      // (see the deployment steps that came with this file). Leave it
-      // as-is and the form will still work — it'll just skip the sheet.
-      const SHEET_WEBAPP_URL = "https://script.google.com/macros/s/AKfycbz2qPmwxGNgJ_JDVRZquw5M5BrX8AsdNDmrh0bK7nyA38H7mGE6p5lEhfvucEziUzjE/exec";
+  const form = document.getElementById('leadForm');
+  const nameField = document.getElementById('nameField');
+  const phoneField = document.getElementById('phoneField');
+  const nameInput = document.getElementById('fullName');
+  const phoneInput = document.getElementById('phoneNumber');
+  const formWrap = document.querySelector('.form-wrap');
+  const successMsg = document.getElementById('successMsg');
+  const downloadAgain = document.getElementById('downloadAgain');
 
-      const form = document.getElementById('leadForm');
-      const nameField = document.getElementById('nameField');
-      const phoneField = document.getElementById('phoneField');
-      const nameInput = document.getElementById('fullName');
-      const phoneInput = document.getElementById('phoneNumber');
-      const formWrap = document.querySelector('.form-wrap');
-      const successMsg = document.getElementById('successMsg');
-      const downloadAgain = document.getElementById('downloadAgain');
+  // The +91 prefix is fixed in the UI, so the input itself should only
+  // ever hold the 10 local digits. Strip anything non-numeric as the
+  // user types, and cap it at 10 digits.
+  phoneInput.addEventListener('input', function(){
+    let cleaned = phoneInput.value.replace(/[^0-9]/g, '').slice(0, 10);
+    if(cleaned !== phoneInput.value) phoneInput.value = cleaned;
+    if(isValidPhone(phoneInput.value)){
+      phoneField.classList.remove('invalid');
+    }
+  });
 
-      function isValidPhone(value) {
-        const digits = value.replace(/[^0-9]/g, '');
-        return digits.length >= 7 && digits.length <= 15;
-      }
+  function isValidPhone(value){
+    const digits = value.replace(/[^0-9]/g, '');
 
-      function triggerDownload() {
-        const a = document.createElement('a');
-        a.href = PDF_PATH;
-        a.download = PDF_FILENAME;
-        document.body.appendChild(a);
-        a.click();
-        document.body.removeChild(a);
-      }
+    // Indian mobile numbers: exactly 10 digits, first digit 6-9
+    // (that's the valid range for Indian mobile numbers; landlines
+    // and other formats aren't accepted here).
+    if(!/^[6-9][0-9]{9}$/.test(digits)) return false;
 
-      function saveLeadLocally(lead) {
-        try {
-          const existing = JSON.parse(localStorage.getItem('enalytix_leads') || '[]');
-          existing.push(lead);
-          localStorage.setItem('enalytix_leads', JSON.stringify(existing));
-        } catch (e) { /* storage unavailable, ignore */ }
-      }
+    // Reject obviously fake input like "9999999999".
+    if(/^(\d)\1+$/.test(digits)) return false;
 
-      form.addEventListener('submit', function (e) {
-        e.preventDefault();
-        let valid = true;
+    return true;
+  }
 
-        if (!nameInput.value.trim()) {
-          nameField.classList.add('invalid');
-          valid = false;
-        } else {
-          nameField.classList.remove('invalid');
-        }
+  function triggerDownload(){
+    const a = document.createElement('a');
+    a.href = PDF_PATH;
+    a.download = PDF_FILENAME;
+    document.body.appendChild(a);
+    a.click();
+    document.body.removeChild(a);
+  }
 
-        if (!isValidPhone(phoneInput.value.trim())) {
-          phoneField.classList.add('invalid');
-          valid = false;
-        } else {
-          phoneField.classList.remove('invalid');
-        }
+  function saveLeadLocally(lead){
+    try{
+      const existing = JSON.parse(localStorage.getItem('enalytix_leads') || '[]');
+      existing.push(lead);
+      localStorage.setItem('enalytix_leads', JSON.stringify(existing));
+    }catch(e){ /* storage unavailable, ignore */ }
+  }
 
-        if (!valid) return;
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    let valid = true;
 
-        const lead = {
-          name: nameInput.value.trim(),
-          phone: phoneInput.value.trim(),
-          timestamp: new Date().toISOString()
-        };
-        saveLeadLocally(lead);
+    if(!nameInput.value.trim()){
+      nameField.classList.add('invalid');
+      valid = false;
+    } else {
+      nameField.classList.remove('invalid');
+    }
 
-        // Forward the lead to the Google Sheet via the Apps Script web app.
-        // "no-cors" mode means we can't read the response, but the request
-        // still goes through and appends the row — so this never blocks
-        // or delays the download below, even if the endpoint is slow,
-        // unreachable, or not yet configured.
-        if (SHEET_WEBAPP_URL && SHEET_WEBAPP_URL.indexOf("PASTE_YOUR") === -1) {
-          fetch(SHEET_WEBAPP_URL, {
-            method: "POST",
-            mode: "no-cors",
-            headers: { "Content-Type": "text/plain;charset=utf-8" },
-            body: JSON.stringify(lead)
-          }).catch(function (err) { /* non-blocking: download still proceeds */ });
-        }
+    if(!isValidPhone(phoneInput.value.trim())){
+      phoneField.classList.add('invalid');
+      valid = false;
+    } else {
+      phoneField.classList.remove('invalid');
+    }
 
-        triggerDownload();
+    if(!valid) return;
 
-        formWrap.classList.add('hide');
-        successMsg.classList.add('show');
-      });
+    const lead = {
+      name: nameInput.value.trim(),
+      phone: "+91" + phoneInput.value.trim(),
+      timestamp: new Date().toISOString()
+    };
+    saveLeadLocally(lead);
 
-      downloadAgain.addEventListener('click', function (e) {
-        e.preventDefault();
-        triggerDownload();
-      });
-    })();
-  </script>
+    // Forward the lead to the Google Sheet via the Apps Script web app.
+    // "no-cors" mode means we can't read the response, but the request
+    // still goes through and appends the row — so this never blocks
+    // or delays the download below, even if the endpoint is slow,
+    // unreachable, or not yet configured.
+    if (SHEET_WEBAPP_URL && SHEET_WEBAPP_URL.indexOf("PASTE_YOUR") === -1) {
+      fetch(SHEET_WEBAPP_URL, {
+        method: "POST",
+        mode: "no-cors",
+        headers: { "Content-Type": "text/plain;charset=utf-8" },
+        body: JSON.stringify(lead)
+      }).catch(function(err){ /* non-blocking: download still proceeds */ });
+    }
+
+    triggerDownload();
+
+    formWrap.classList.add('hide');
+    successMsg.classList.add('show');
+  });
+
+  downloadAgain.addEventListener('click', function(e){
+    e.preventDefault();
+    triggerDownload();
+  });
+})();
+</script>
 
 </body>
-
 </html>
